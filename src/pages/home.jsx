@@ -18,6 +18,11 @@ const otherBooks = [
         image: "/watching-human-rights.jpg",
         link: "https://www.goodreads.com/book/show/16694104-watching-human-rights",
     },
+    {
+        title: "The Routledge Handbook on Extraterritorial Human Rights Obligations",
+        image: "/routledge.jpg",
+        link: "https://www.routledge.com/The-Routledge-Handbook-on-Extraterritorial-Human-Rights-Obligations/Gibney-Turkelli-Krajewski-Vandenhole/p/book/9780367546571",
+    }
 ];
 
 function Home() {
@@ -91,7 +96,15 @@ function Home() {
                         </h3>
 
                         <p>
-                            Brief biography.
+                            Mark Gibney is the Carol G. Belk Distinguished Professor at UNC Asheville
+                            and an Affiliated Professor at the Raoul Wallenberg Institute in Lund, Sweden.
+                            He is also a member of the Economic and Social Rights Group (ESRG), Human Rights Center
+                            at the University of Connecticut. Since 1984, Gibney has directed the 
+                            <a href="www.politicalterrorscale.org"> Political Terror Scale (PTS)</a>, which measures
+                            levels of physical integrity violations in more than 185 countries. Professor Gibney is
+                            also one of the founding members of the <a href="www.etoconsortium.org">Extraterritorial
+                            Obligations (ETO) Human Rights Consortium</a>, which in November 2011 produced the Maastricht
+                            Principles on Extraterritorial Obligations of States in the area of Economic, Social and Cultural Rights.
                         </p>
                     </div>
 

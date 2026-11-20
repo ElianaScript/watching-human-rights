@@ -6,6 +6,7 @@ export default function Banner() {
             <nav className="banner-nav">
                 <a href="/">Home</a>
                 <a href="/interviews">Interviews</a>
+                <a href="/movie">Movie Reviews</a>
             </nav>
         </header>
     )

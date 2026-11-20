@@ -180,10 +180,7 @@ function Interviews() {
             </p>
           )}
         </section>
-
-        <footer className="interviews-footer">
-
-        </footer>
+        
       </section>
     </main>
   );
