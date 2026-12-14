@@ -22,3 +22,5 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+echo "public/WHR-Palestine-Israel.mp4" >> .gitignore
+echo "public/WHR-Ukraine.mp4" >> .gitignore

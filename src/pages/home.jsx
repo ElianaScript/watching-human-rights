@@ -29,29 +29,58 @@ function Home() {
     return (
         <main className="home">
 
-            {/* Featured New Book */}
             <section className="home-hero">
                 <div className="home-hero-inner">
 
-                    <div className="home-hero-cover">
-                        <img
-                            src="/new-book-cover.jpg"
-                            alt="Cover of the new book"
-                            className="home-book-cover"
-                        />
-                    </div>
-
                     <div className="home-hero-content">
 
+                        <p className="home-eyebrow">
+                            EXPLORING THE INTERSECTION OF
+                            FILM &amp; HUMAN RIGHTS
+                        </p>
+
+                        <h1>
+                            The stories
+                            <em> we watch.</em>
+                            <br />
+                            The rights
+                            <em> we defend.</em>
+                        </h1>
+
+                        <div className="home-hero-line"></div>
+
                         <p className="home-hero-description">
-                            Explore films examining human rights,
-                            international law, and the questions that shape
-                            our understanding of justice.
+                            Explore films, scholarship, and conversations
+                            examining human rights and the questions that
+                            shape our understanding of justice.
+                        </p>
+
+                        <a
+                            href="#featured-book"
+                            className="home-hero-link"
+                        >
+                            EXPLORE DR. MARK GIBNEY'S MOST RECENT PUBLICATION
+                            <span>→</span>
+                        </a>
+
+                    </div>
+
+                    <div className="home-hero-cover">
+                        <div className="home-cover-decoration"></div>
+
+                        <img
+                            src="/new-book-cover.jpg"
+                            alt="Cover of the featured book"
+                            className="home-book-cover"
+                        />
+
+                        <p className="home-cover-caption">
                         </p>
                     </div>
 
                 </div>
             </section>
+
 
             <section
                 className="home-featured-book"
@@ -59,11 +88,14 @@ function Home() {
             >
                 <div className="home-section-inner">
 
-                    <h2>A Closer Look</h2>
+                    <div className="home-section-heading">
+                        <p className="home-eyebrow">THE FEATURED WORK</p>
+                        <h2>A Closer Look</h2>
+                    </div>
 
                     <p className="home-book-description">
-
-                        Description of book -- central themes -- what is included in the book.
+                        Description of book -- central themes --
+                        what is included in the book.
                     </p>
 
                     <blockquote className="home-quote">
@@ -71,10 +103,11 @@ function Home() {
 
                         <p>
                             Compelling quote from book
-                            <span className="home-quote-mark"> " </span>
                         </p>
 
-                        <cite>— quote from <em>Watching Human Rights</em></cite>
+                        <cite>
+                            — From <em>Watching Human Rights</em>
+                        </cite>
                     </blockquote>
 
                 </div>
@@ -84,58 +117,98 @@ function Home() {
             <section className="home-author">
                 <div className="home-author-inner">
 
-                    <img
-                        src="/Mark-Gibney-Headshot.jpg"
-                        alt="Dr. Mark Gibney"
-                        className="home-author-image"
-                    />
+                    <div className="home-author-image-wrap">
+                        <img
+                            src="/Mark-Gibney-Headshot.jpg"
+                            alt="Dr. Mark Gibney"
+                            className="home-author-image"
+                        />
+                        <div className="home-author-image-accent"></div>
+                    </div>
 
                     <div className="home-author-content">
-                        <h3 className="home-eyebrow">
-                            ABOUT THE AUTHOR
+
+                        <h2>About the Author</h2>
+
+                        <h3 className="home-author-name">
+                            Dr. Mark Gibney
                         </h3>
 
                         <p>
-                            Mark Gibney is the Carol G. Belk Distinguished Professor at UNC Asheville
-                            and an Affiliated Professor at the Raoul Wallenberg Institute in Lund, Sweden.
-                            He is also a member of the Economic and Social Rights Group (ESRG), Human Rights Center
-                            at the University of Connecticut. Since 1984, Gibney has directed the 
-                            <a href="www.politicalterrorscale.org"> Political Terror Scale (PTS)</a>, which measures
-                            levels of physical integrity violations in more than 185 countries. Professor Gibney is
-                            also one of the founding members of the <a href="www.etoconsortium.org">Extraterritorial
-                            Obligations (ETO) Human Rights Consortium</a>, which in November 2011 produced the Maastricht
-                            Principles on Extraterritorial Obligations of States in the area of Economic, Social and Cultural Rights.
+                            Mark Gibney is the Carol G. Belk Distinguished
+                            Professor at UNC Asheville and an Affiliated
+                            Professor at the Raoul Wallenberg Institute
+                            in Lund, Sweden. He is also a member of the
+                            Economic and Social Rights Group (ESRG),
+                            Human Rights Center at the University of
+                            Connecticut.
+
+                            Since 1984, Gibney has directed the
+                            <a href="https://www.politicalterrorscale.org">
+                                {" "}Political Terror Scale (PTS)
+                            </a>,
+                            which measures levels of physical integrity
+                            violations in more than 185 countries.
+
+                            Professor Gibney is also one of the founding
+                            members of the
+                            <a href="https://www.etoconsortium.org">
+                                {" "}Extraterritorial Obligations (ETO)
+                                Human Rights Consortium
+                            </a>,
+                            which in November 2011 produced the Maastricht
+                            Principles on Extraterritorial Obligations
+                            of States in the area of Economic, Social
+                            and Cultural Rights.
                         </p>
+
                     </div>
 
                 </div>
             </section>
 
-
             <section className="home-publications">
+
+                <div className="home-publications-heading">
+                    <p className="home-eyebrow">
+                        RESEARCH &amp; SCHOLARSHIP
+                    </p>
+
+                    <h2>More From the Author</h2>
+
+                    <p>
+                        Explore additional publications and research
+                        examining human rights and international law.
+                    </p>
+                </div>
+
                 <div className="home-books-grid">
 
-
-                    <h2>Other Books & Publications From the Author</h2>
-
-                    <div className="home-books-grid">
-                        {otherBooks.map((book, index) => (
-                            <a
-                                href={book.link}
-                                className="home-book-card"
-                                key={index}
-                            >
+                    {otherBooks.map((book, index) => (
+                        <a
+                            href={book.link}
+                            className="home-book-card"
+                            key={index}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <div className="home-book-card-image">
                                 <img
                                     src={book.image}
                                     alt={`Cover of ${book.title}`}
                                 />
+                            </div>
 
-                                <h3>{book.title}</h3>
-                            </a>
-                        ))}
-                    </div>
+                            <h3>{book.title}</h3>
+
+                            <span className="home-book-card-link">
+                                VIEW PUBLICATION →
+                            </span>
+                        </a>
+                    ))}
 
                 </div>
+
             </section>
 
         </main>
@@ -143,4 +216,3 @@ function Home() {
 }
 
 export default Home;
-
